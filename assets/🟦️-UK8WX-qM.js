@@ -1,0 +1,1 @@
+import{j as o}from"./🌐️-2dBfsm7w.js";import{P as n,a as r,b as i}from"./🟦️-UcQWD9SK.js";import"./🟦️-CZPMRgLh.js";function l(e){return o.jsxs(n,{open:e.open,onOpenChange:e.onOpenChange,children:[o.jsx(r,{asChild:!0,children:e.trigger}),o.jsx(i,{side:"bottom",align:"end",sideOffset:0,"aria-label":e.label,className:"course-popover",children:e.children})]})}export{l as PopoverMenu};
